@@ -176,8 +176,9 @@ The application is built using a hybrid UI approach combining Jetpack Compose an
 
 ## Contributors
 
-| Name | NIM | Responsibilities | Estimated Hours |
-|------|-----|------------------|-----------------|
-| Sabilul Huda | 13523072 | Map, Location & permissions, WebSocket, Sensors, Favorite location | 45–50 hours |
-| Athian Nugraha Muarajuang | 13523106 | Home, Create&Detail Family, Pin Family, Search & Filter Family | 45–50 hours |
-| Henry Filberto Shenelo | 13523108 | Authentication flow, MainActivity (navbar, header, FAB), Profile page, Network sensing  | 45–50 hours |
+| Name                      |
+| ------------------------- |
+| Sabilul Huda              |
+| Athian Nugraha Muarajuang |
+| Henry Filberto Shenelo    |
+
