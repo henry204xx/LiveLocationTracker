@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/homeFamilyCardRoot"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:background="@drawable/bg_home_surface"
+    android:clickable="true"
+    android:elevation="@dimen/home_card_elevation"
+    android:focusable="true"
+    android:foreground="?attr/selectableItemBackground"
+    android:orientation="vertical"
+    android:minWidth="@dimen/home_family_card_width"
+    android:minHeight="@dimen/home_family_card_height"
+    android:padding="@dimen/home_card_padding">
+
+    <FrameLayout
+        android:id="@+id/homeFamilyChipView"
+        android:layout_width="@dimen/home_icon_chip_size"
+        android:layout_height="@dimen/home_icon_chip_size"
+        android:background="@drawable/bg_home_family_chip_peach">
+
+        <ImageView
+            android:id="@+id/homeFamilyIconImageView"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/home_icon_content_description"
+            android:scaleType="fitCenter"
+            android:visibility="gone"
+            tools:src="@drawable/ic_home_active"
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/homeFamilyEmojiTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textSize="20sp"
+            tools:text="🏠" />
+    </FrameLayout>
+
+    <TextView
+        android:id="@+id/homeFamilyTitleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:maxLines="2"
+        android:textColor="@color/home_title"
+        android:textSize="14sp"
+        android:textStyle="bold"
+        tools:text="Maulana Family" />
+
+    <TextView
+        android:id="@+id/homeFamilySubtitleTextView"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/home_muted"
+        android:textSize="12sp"
+        tools:text="4 members" />
+
+    <Space
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <LinearLayout
+        android:id="@+id/homeFamilyAvatarContainer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        tools:ignore="UselessParent" />
+</LinearLayout>

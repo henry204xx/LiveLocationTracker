@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">mad.labpro.hmif.dev</domain>
+
+        <!--
+          TODO: Verify these pins against the backend's current public key set before release.
+          NOTE: Keep this pin set aligned with Constants.API_CERTIFICATE_PINS for OkHttp traffic.
+          NOTE: These are SHA-256 Subject Public Key Info (SPKI) pins, matching OkHttp CertificatePinner format.
+        -->
+        <pin-set expiration="2027-03-12">
+            <!-- Leaf cert SPKI -->
+            <pin digest="SHA-256">Hod//fULy4qSeaufSKJh7e9ZMoSnpkxT7N099wPNji0=</pin>
+            <!-- Backup: Let's Encrypt R13 intermediate CA (valid until 2027-03-12) -->
+            <pin digest="SHA-256">AlSQhgtJirc8ahLyekmtX+Iw+v46yPYRLJt9Cq1GlB0=</pin>
+        </pin-set>
+    </domain-config>
+</network-security-config>

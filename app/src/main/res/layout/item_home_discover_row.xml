@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:id="@+id/homeDiscoverRowClickableArea"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        android:focusable="true"
+        android:foreground="?attr/selectableItemBackground"
+        android:gravity="center_vertical"
+        android:minHeight="@dimen/home_row_min_height"
+        android:orientation="horizontal"
+        android:paddingStart="@dimen/home_section_horizontal_padding"
+        android:paddingTop="@dimen/home_card_gap"
+        android:paddingEnd="@dimen/home_section_horizontal_padding"
+        android:paddingBottom="@dimen/home_card_gap">
+
+        <FrameLayout
+            android:id="@+id/homeDiscoverChipView"
+            android:layout_width="@dimen/home_discover_icon_size"
+            android:layout_height="@dimen/home_discover_icon_size"
+            android:background="@drawable/bg_home_discover_chip_cream">
+
+            <ImageView
+                android:id="@+id/homeDiscoverIconImageView"
+                android:layout_width="22dp"
+                android:layout_height="22dp"
+                android:layout_gravity="center"
+                android:contentDescription="@string/home_icon_content_description"
+                android:scaleType="fitCenter"
+                android:visibility="gone"
+                tools:src="@drawable/ic_map_active"
+                tools:visibility="visible" />
+
+            <TextView
+                android:id="@+id/homeDiscoverEmojiTextView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="center"
+                android:textSize="18sp"
+                tools:text="🌟" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/homeDiscoverTitleTextView"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="@dimen/home_card_gap"
+            android:layout_weight="1"
+            android:maxLines="2"
+            android:textColor="@color/home_title"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            tools:text="Neighborhood Watch" />
+
+        <LinearLayout
+            android:id="@+id/homeDiscoverAvatarContainer"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginEnd="10dp"
+            android:orientation="horizontal"
+            tools:ignore="UselessParent" />
+
+        <TextView
+            android:id="@+id/homeJoinTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_home_join_pill"
+            android:clickable="true"
+            android:focusable="true"
+            android:gravity="center"
+            android:minHeight="@dimen/home_join_height"
+            android:minWidth="@dimen/home_join_min_width"
+            android:paddingStart="14dp"
+            android:paddingTop="8dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="8dp"
+            android:text="@string/home_join"
+            android:textColor="@color/color_21_101_192"
+            android:textSize="13sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View
+        android:id="@+id/homeDiscoverDividerView"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/home_divider"
+        android:layout_marginStart="@dimen/home_section_horizontal_padding"
+        android:layout_marginEnd="@dimen/home_section_horizontal_padding" />
+</LinearLayout>

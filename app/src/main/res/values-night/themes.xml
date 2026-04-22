@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Theme.Nimons360" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/color_21_101_192</item>
+        <item name="colorPrimaryVariant">@color/color_21_101_192</item>
+        <item name="colorOnPrimary">@color/black</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/color_21_101_192</item>
+        <item name="colorSecondaryVariant">@color/color_21_101_192</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">@color/home_surface</item>
+        <!-- Customize your theme here. -->
+    </style>
+</resources>
